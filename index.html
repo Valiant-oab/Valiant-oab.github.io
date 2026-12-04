@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Valiant Game Studio | Horror games for mobile</title>
+<meta name="description" content="The Valiant Game Studio is an indie studio making horror games for mobile. Our games: Mishap: Lantham Hotel and Horror Blast.">
+<meta property="og:title" content="The Valiant Game Studio">
+<meta property="og:description" content="Indie horror games for mobile. Mishap: Lantham Hotel and Horror Blast.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#120c0e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🗝️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"The Valiant Game Studio","email":"orcunrd@gmail.com","description":"Indie studio making horror games for mobile."}
+</script>
+<style>
+:root{
+  --ink:#120c0e; --wine:#3a1219; --wine-2:#5a1a24; --bone:#efe6d2; --brass:#c19a52; --moss:#1f2b26; --muted:#b9ad97;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Work Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--bone);font-family:var(--sans);font-size:1.0625rem;line-height:1.65;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:var(--brass)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+
+/* Hero: a brass hotel door plate on dark wine wallpaper */
+.hero{background:
+  repeating-linear-gradient(90deg,transparent 0 38px,rgba(255,255,255,.025) 38px 40px),
+  linear-gradient(180deg,var(--wine),var(--ink) 92%);
+  padding:4.5rem 0 5rem;text-align:left}
+.plate{display:inline-block;border:2px solid var(--brass);padding:1.5rem 1.75rem 1.6rem;max-width:34rem;
+  background:linear-gradient(160deg,#1a1114,#0e090b);box-shadow:inset 0 0 0 6px #0e090b,inset 0 0 0 7px rgba(193,154,82,.5)}
+.plate h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.4rem,9vw,4.2rem);line-height:1;margin:0;color:var(--brass);
+  animation:flicker 2.4s .3s 1 both}
+.plate p{margin:.9rem 0 0;color:var(--muted);font-size:1rem}
+.cta{display:inline-block;margin-top:2rem;padding:.85rem 1.5rem;background:var(--brass);color:var(--ink);font-weight:500;text-decoration:none;border-radius:2px}
+.cta:hover{background:var(--bone)}
+@keyframes flicker{
+  0%,18%,22%,54%{opacity:.25}
+  20%,24%,56%,100%{opacity:1}
+  60%{opacity:.7}
+  62%{opacity:1}
+}
+@media (prefers-reduced-motion:reduce){.plate h1{animation:none}html{scroll-behavior:auto}}
+
+section{padding:4rem 0}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.9rem,6vw,2.8rem);margin:0 0 1.5rem;line-height:1.1}
+.lead{max-width:38rem;color:var(--muted)}
+
+/* Games */
+.games{display:grid;gap:1.25rem;grid-template-columns:1fr}
+@media(min-width:48rem){.games{grid-template-columns:1.5fr 1fr}}
+.game{padding:2rem 1.75rem;border:1px solid rgba(193,154,82,.35)}
+.game.main{background:var(--wine);min-height:18rem;display:flex;flex-direction:column;justify-content:flex-end}
+.game.side{background:var(--moss)}
+.game h3{font-family:var(--serif);font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.1;margin:0 0 .6rem}
+.game p{margin:0 0 1rem;max-width:30rem}
+.status{display:inline-block;align-self:flex-start;border:1px solid var(--brass);color:var(--brass);padding:.2rem .7rem;font-size:.9rem;border-radius:99px}
+.blocks{display:grid;grid-template-columns:repeat(4,1.6rem);gap:.3rem;margin-bottom:1.5rem}
+.blocks i{display:block;height:1.6rem;background:rgba(239,230,210,.08)}
+.blocks i.f{background:var(--brass)}
+.blocks i.g{background:var(--wine-2)}
+
+.about{background:var(--moss)}
+.about .wrap{display:grid;gap:2rem}
+@media(min-width:48rem){.about .wrap{grid-template-columns:1fr 1.3fr;align-items:start}}
+.about p{margin:0 0 1rem;max-width:38rem}
+
+footer{padding:3rem 0 4rem;border-top:1px solid rgba(193,154,82,.3)}
+.mail{font-family:var(--serif);font-size:clamp(1.5rem,6vw,2.4rem);color:var(--bone);word-break:break-word}
+footer small{display:block;margin-top:2rem;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="plate">
+      <h1>The Valiant Game Studio</h1>
+      <p>We make horror games for your phone.</p>
+    </div>
+    <br>
+    <a class="cta" href="#games">See our games</a>
+  </div>
+</header>
+
+<main>
+  <section id="games">
+    <div class="wrap">
+      <h2>Our games</h2>
+      <div class="games">
+        <article class="game main">
+          <h3>Mishap: Lantham Hotel</h3>
+          <p>Something is wrong at the Lantham Hotel. Explore its halls, open the wrong doors and find out why nobody checks out.</p>
+          <span class="status">Coming soon to mobile</span>
+        </article>
+        <article class="game side">
+          <div class="blocks" aria-hidden="true">
+            <i class="f"></i><i class="f"></i><i></i><i></i>
+            <i class="g"></i><i class="f"></i><i class="f"></i><i></i>
+            <i class="g"></i><i></i><i class="f"></i><i class="g"></i>
+            <i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i>
+          </div>
+          <h3>Horror Blast</h3>
+          <p>A block puzzle game with a horror twist. Fit the pieces, clear the lines and stay ahead of the dark.</p>
+          <span class="status">In development</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <h2>About the studio</h2>
+      <div>
+        <p class="lead">The Valiant Game Studio is an independent studio. We build mobile games in Unreal Engine 5, and we care about atmosphere, tension and games that feel good on a phone.</p>
+        <p>We are a small team, and every game is made by hand from the first sketch to the last bug fix.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Questions, press or partnerships? Write to us:</p>
+    <a class="mail" href="mailto:orcunrd@gmail.com">orcunrd@gmail.com</a>
+    <small>© 2026 The Valiant Game Studio</small>
+  </div>
+</footer>
+
+</body>
+</html>
