@@ -303,10 +303,10 @@ addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;
 /* gallery carousel */
 var gal=document.getElementById('gal'),dots=document.getElementById('dots');
 gi.forEach(function(){dots.appendChild(document.createElement('i'))});
-function step(){return gal.children[1].offsetLeft-gal.children[0].offsetLeft}
-function cidx(){return Math.round(gal.scrollLeft/step())}
+function gstep(){return gal.children[1].offsetLeft-gal.children[0].offsetLeft}
+function cidx(){return Math.round(gal.scrollLeft/gstep())}
 function mark(){var k=cidx();[].forEach.call(dots.children,function(d,i){d.className=i===k?'on':''})}
-function go(d){gal.scrollTo({left:Math.max(0,Math.min(gi.length-1,cidx()+d))*step(),behavior:reduce?'auto':'smooth'})}
+function go(d){gal.scrollTo({left:Math.max(0,Math.min(gi.length-1,cidx()+d))*gstep(),behavior:reduce?'auto':'smooth'})}
 gal.addEventListener('scroll',mark);
 document.querySelector('.gp').onclick=function(){go(-1)};document.querySelector('.gn').onclick=function(){go(1)};mark();
 
